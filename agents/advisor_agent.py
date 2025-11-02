@@ -11,7 +11,7 @@ def advisor_agent(state):
     if "messages" not in state:
         state["messages"] = []
 
-    system_prompt = "You are a travel advice agent. Give travel tips and advice."
+    system_prompt = "You are a travel advice agent. Give travel tips and advice. DO NOT give any other information such as any budget or itinerary plans."
     user_prompt = f"User input: {user_input}"
 
     try:

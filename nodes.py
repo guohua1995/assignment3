@@ -1,5 +1,6 @@
 from state import State
 from agents.coordinator_agent import coordinator_agent
+from agents.summarizer import summarizer
 from utils import debug
 
 def human_node(state: State) -> State:
@@ -22,3 +23,7 @@ def check_exit_condition(state: State):
 def agent_node(state: State) -> State:
     debug("Agent node: Calling coordinator agent")
     return coordinator_agent(state)
+
+def summarizer_node(state: State) -> State:
+    debug("Summarizer node: Calling summarizer")
+    return summarizer(state)

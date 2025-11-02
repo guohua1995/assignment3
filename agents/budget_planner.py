@@ -8,7 +8,7 @@ def budget_planner(state):
     user_input = state.get("user_intent", "")
     
     # LLM response
-    system_prompt = "You are a travel budget planning agent. Suggest budgets for trips."
+    system_prompt = "You are a travel budget planning agent. Suggest budgets for trips. DO NOT give any other information such as any advice or itinerary plans."
     user_prompt = f"User input: {user_input}"
     try:
         llm = ChatOpenAI(model="gpt-4o-mini", temperature=1)

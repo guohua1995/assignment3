@@ -6,7 +6,7 @@ def itinerary_planner(state):
     debug("Itinerary Planner: Starting")
     user_input = state.get("user_intent", "")
     
-    system_prompt = "You are an itinerary planning agent. Suggest a travel itinerary."
+    system_prompt = "You are an itinerary planning agent. Suggest a travel itinerary. DO NOT give any other information such as any budget or advice."
     user_prompt = f"User input: {user_input}"
     try:
         llm = ChatOpenAI(model="gpt-4o-mini", temperature=1)
