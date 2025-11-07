@@ -1,3 +1,11 @@
+# Team 1:
+Done by
+Guo Hua Ang
+Heng Yiren, Jannai
+Liow Zhi Hao
+Melissa Leong Sze En
+Mohamed Taufik Bin Mohamed Tajudeen
+
 # Overview
 
 This project solution is a travel planning assistant that does the following:
